@@ -18,7 +18,7 @@ public class Chambre {
     @Enumerated(EnumType.STRING)
     private TypeChambre typeC;
     @ManyToOne
-    @JoinColumn(name = "id_bloc")
+    @JoinColumn(name = "id-bloc")
     private Bloc bloc;
 
     @OneToMany(mappedBy = "chambre")
